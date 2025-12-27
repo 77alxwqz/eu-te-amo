@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow: hidden;
+  background: radial-gradient(circle at top, #1a1a2e, #0f0f1a);
+  font-family: Arial, sans-serif;
+  touch-action: manipulation;
+}
+
+#container {
+  position: fixed;
+  inset: 0;
+}
+
+.coracao {
+  position: absolute;
+  color: #ff4d6d;
+  font-size: clamp(14px, 3vw, 22px);
+  pointer-events: none;
+  transition: transform 1.2s ease, left 1.5s ease, top 1.5s ease;
+  animation: flutuar 4s ease-in-out infinite;
+}
+
+@keyframes flutuar {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+#texto {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: clamp(24px, 6vw, 48px);
+  font-weight: bold;
+  color: #ffe5ec;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 1.2s ease;
+  padding: 0 16px;
+}
